@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Winter Arc Tracker</title>
+<link rel="stylesheet" href="style.css">
+<script src="chart.min.js"></script>
+</head>
+<body>
+<div class="container">
+  <h1>❄️ AI Winter Arc Tracker</h1>
+  <div id="aiQuote" class="quote">Loading motivational message...</div>
+
+  <h2>Monthly Syllabus Setup</h2>
+  <div id="syllabusForm">
+    <label>Subject: <input type="text" id="subjectName" placeholder="Physics"></label>
+    <label>Topics (comma-separated): <input type="text" id="topics" placeholder="Friction,Work,Energy"></label>
+    <button id="saveSyllabus">Save Syllabus</button>
+  </div>
+
+  <h2>Today's Tasks</h2>
+  <div id="tasksContainer"></div>
+  <button id="save">Save Progress ✅</button>
+
+  <h2>Gun Park Workout</h2>
+  <div id="workoutTableContainer"></div>
+  <div id="todayWorkout"></div>
+
+  <h2>Progress Charts</h2>
+  <canvas id="weeklyChart"></canvas>
+  <canvas id="monthlyChart"></canvas>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
